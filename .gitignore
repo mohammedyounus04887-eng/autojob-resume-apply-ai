@@ -13,3 +13,29 @@ venv/
 backend/.venv/
 backend/venv/
 __pycache__/
+# Python
+backend/venv/
+backend/.venv/
+__pycache__/
+*.pyc
+
+# Env files
+.env
+.env.local
+backend/.env
+frontend/.env.local
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Database / uploaded files
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+backend/*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
